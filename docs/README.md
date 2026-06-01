@@ -1,11 +1,13 @@
 # Documentacao do Laboratorio
 
-Este repositorio funciona como laboratorio curto para estudar quatro frentes complementares de governanca no GitHub:
+Este repositorio funciona como laboratorio curto para estudar varias frentes complementares de governanca no GitHub e no fluxo de deploy:
 
 - `Dependabot`
 - `Gitleaks`
 - `GitHub Secret Scanning`
 - `GitHub Push Protection`
+- `Governanca de deploy`
+- `Readiness de deploy`
 
 Cada tema foi separado em sua propria pasta para facilitar leitura, comparacao e reaproveitamento.
 
@@ -15,6 +17,8 @@ Cada tema foi separado em sua propria pasta para facilitar leitura, comparacao e
 - `docs/gitleaks/`: deteccao de segredos via ferramenta externa e uso em pipeline
 - `docs/github-secret-scanning/`: deteccao nativa do GitHub para credenciais expostas
 - `docs/push-protection/`: bloqueio preventivo de pushes com segredos suportados
+- `docs/deploy-governance/`: guardrails tecnicos para reduzir falhas antes, durante e depois do deploy
+- `docs/deploy-readiness/`: laboratorio de CI superficial versus validacao real de startup
 
 ## Guias de sintese na raiz
 

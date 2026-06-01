@@ -25,3 +25,8 @@ jobs:
 
       - name: Run npm smoke test
         run: npm test
+
+      - name: Explain why this CI can miss production startup failures
+        run: |
+          echo "This workflow is intentionally superficial."
+          echo "It does not run npm start or verify runtime health."

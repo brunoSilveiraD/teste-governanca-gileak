@@ -2,9 +2,11 @@
   "name": "teste-governanca-gileak-dependabot-lab",
   "version": "1.0.0",
   "private": true,
-  "description": "Repositorio minimo para validar Dependabot em npm, nuget e github-actions.",
+  "description": "Laboratorio para validar governanca, CI superficial e falhas que aparecem so em runtime.",
   "scripts": {
-    "test": "node -e \"console.log('dependabot lab ok')\""
+    "test": "node -e \"console.log('ci superficial ok: nenhum startup real foi validado')\"",
+    "start": "node src/runtime-lab/server.js",
+    "verify:runtime": "node src/runtime-lab/verify-runtime.js"
   },
   "dependencies": {
     "axios": "1.6.0"

@@ -34,6 +34,7 @@ Pela documentacao oficial, `Dependabot version updates`:
 
 - `exemplos-no-repo.md`: mostra como o laboratorio atual foi montado
 - `cenarios-e-limites.md`: resume casos de sucesso, falha e cuidados de interpretacao
+- `alternativas-ao-dependabot.md`: compara ferramentas alternativas e perfis de uso
 
 ## Referencias oficiais
 
