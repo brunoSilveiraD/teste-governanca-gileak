@@ -34,6 +34,7 @@ O resultado e um scanner de padrao. Isso significa que um achado pode ser:
 
 - `exemplos-no-repo.md`: mostra o tipo de cobertura e a leitura de findings
 - `pipeline-e-falsos-positivos.md`: mostra como colocar o scan em workflow e como lidar com ruido
+- `alternativas-ao-gitleaks.md`: compara opcoes de mercado e quando cada uma faz mais sentido
 
 ## Referencias oficiais
 
